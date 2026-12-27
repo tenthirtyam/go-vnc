@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// SPDX-FileCopyrightText: Ryan Johnson
+// SPDX-FileCopyrightText: 2025-2026 Ryan Johnson
 
 package vnc
 
